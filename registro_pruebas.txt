@@ -1,0 +1,30 @@
+
+===============================
+🧪 PRUEBA: Descargar CSV
+🕒 FECHA Y HORA: 2025-07-04 13:45:54
+📄 RESULTADO: ✅ Éxito
+===============================
+
+===============================
+🧪 PRUEBA: Eliminar Persona
+🕒 FECHA Y HORA: 2025-07-04 13:45:55
+📄 RESULTADO: ✅ Éxito
+===============================
+
+===============================
+🧪 PRUEBA: Cargar Página Principal
+🕒 FECHA Y HORA: 2025-07-04 13:45:55
+📄 RESULTADO: ✅ Éxito
+===============================
+
+===============================
+🧪 PRUEBA: Modificar Persona
+🕒 FECHA Y HORA: 2025-07-04 13:45:55
+📄 RESULTADO: ✅ Éxito
+===============================
+
+===============================
+🧪 PRUEBA: Registrar Persona
+🕒 FECHA Y HORA: 2025-07-04 13:45:56
+📄 RESULTADO: ✅ Éxito
+===============================
